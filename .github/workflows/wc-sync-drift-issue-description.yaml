@@ -15,6 +15,6 @@ jobs:
 
     steps:
       - name: Sync drift issue description
-        uses: suzuki-shunsuke/tfaction@v2.3.5
+        uses: suzuki-shunsuke/tfaction@v2.5.0
         with:
           action: sync-drift-issue-description
